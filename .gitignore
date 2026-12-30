@@ -1,0 +1,12 @@
+## Visual Studio / .NET
+bin/
+obj/
+.vs/
+*.user
+*.suo
+TestResults/
+artifacts/
+
+## OS
+Thumbs.db
+Desktop.ini

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <!-- DeskFlow icon: three frames of the same desktop.
+       The two outlined frames are past moments, fading with age;
+       the solid white frame is the present desktop with its window layout;
+       the amber point pins the frozen moment. Flat geometry, no gradients. -->
+  <rect x="32" y="32" width="960" height="960" rx="224" fill="#182233"/>
+  <g transform="translate(-72 8) scale(1.14)">
+    <rect x="330" y="150" width="520" height="410" rx="44" fill="none" stroke="#46617F" stroke-width="30"/>
+    <rect x="272" y="208" width="520" height="410" rx="44" fill="none" stroke="#7C9DBD" stroke-width="30"/>
+    <rect x="174" y="316" width="520" height="410" rx="44" fill="#F4F7FA"/>
+    <rect x="214" y="392" width="190" height="294" rx="24" fill="#2E5E8C"/>
+    <rect x="432" y="392" width="222" height="134" rx="24" fill="#D8E3EE"/>
+    <rect x="432" y="552" width="222" height="134" rx="24" fill="#D8E3EE"/>
+    <circle cx="232" cy="338" r="17" fill="#F2A93B"/>
+    <circle cx="292" cy="338" r="17" fill="#D8E3EE"/>
+    <circle cx="352" cy="338" r="17" fill="#D8E3EE"/>
+    <circle cx="694" cy="316" r="62" fill="#182233"/>
+    <circle cx="694" cy="316" r="44" fill="#F2A93B"/>
+  </g>
+</svg>

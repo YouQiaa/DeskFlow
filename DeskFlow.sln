@@ -1,0 +1,31 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DeskFlow", "src\DeskFlow\DeskFlow.csproj", "{FC674F44-FA61-4446-9CE6-A187E668483B}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DeskFlow.Core", "src\DeskFlow.Core\DeskFlow.Core.csproj", "{62F186B9-564F-4288-A285-0EC7E0933EBD}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DeskFlow.Core.Tests", "tests\DeskFlow.Core.Tests\DeskFlow.Core.Tests.csproj", "{F275C15F-31C8-4B87-AC44-452EF6B8F3A3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FC674F44-FA61-4446-9CE6-A187E668483B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FC674F44-FA61-4446-9CE6-A187E668483B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FC674F44-FA61-4446-9CE6-A187E668483B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FC674F44-FA61-4446-9CE6-A187E668483B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{62F186B9-564F-4288-A285-0EC7E0933EBD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{62F186B9-564F-4288-A285-0EC7E0933EBD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{62F186B9-564F-4288-A285-0EC7E0933EBD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{62F186B9-564F-4288-A285-0EC7E0933EBD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F275C15F-31C8-4B87-AC44-452EF6B8F3A3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F275C15F-31C8-4B87-AC44-452EF6B8F3A3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F275C15F-31C8-4B87-AC44-452EF6B8F3A3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F275C15F-31C8-4B87-AC44-452EF6B8F3A3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
